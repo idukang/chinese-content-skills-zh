@@ -1,0 +1,9 @@
+{
+  "name": "chinese-content-slide-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pptxgenjs": "^4.0.1"
+  }
+}
